@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PIN Generation Success</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .success-box {
+      background: linear-gradient(135deg, #4caf50, #2e7d32);
+      color: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      opacity: 0;
+      transform: translateY(-30px);
+      animation: slideFadeIn 1s forwards, pulseGlow 2s infinite;
+    }
+
+    .success-box h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    /* Anchor styled as button */
+    .success-box a {
+      display: inline-block;
+      background: #fff;
+      color: #2e7d32;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .success-box a:hover {
+      background: #2e7d32;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    /* Slide + fade in effect */
+    @keyframes slideFadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Gentle glowing pulse */
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 0 10px rgba(76, 175, 80, 0.6); }
+      50% { box-shadow: 0 0 25px rgba(76, 175, 80, 1); }
+      100% { box-shadow: 0 0 10px rgba(76, 175, 80, 0.6); }
+    }
+  </style>
+</head>
+<body>
+  <div class="success-box">
+    <h2>✔ Your PIN Generation Successful!</h2>
+    <a href="index.html">OK</a>
+  </div>
+</body>
+</html>

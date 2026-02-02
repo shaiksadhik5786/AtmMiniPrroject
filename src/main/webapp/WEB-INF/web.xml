@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app >
+	<display-name>AtmMiniProject</display-name>
+	
+	<servlet>
+		<servlet-name>CheckBalance</servlet-name>
+		<servlet-class>com.atm.servlet.CheckBalance</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CheckBalance</servlet-name>
+		<url-pattern>/CheckBalance</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>WithdrawalServlet</servlet-name>
+		<servlet-class>com.atm.servlet.WithdrawalServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>WithdrawalServlet</servlet-name>
+		<url-pattern>/WithdrawalServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>DepositServlet</servlet-name>
+		<servlet-class>com.atm.servlet.DepositServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>DepositServlet</servlet-name>
+		<url-pattern>/DepositServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>PinGenerationServlet</servlet-name>
+		<servlet-class>com.atm.servlet.PinGenerationServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>PinGenerationServlet</servlet-name>
+		<url-pattern>/PinGenerationServlet</url-pattern>
+	</servlet-mapping>
+	
+	<welcome-file-list>
+	<welcome-file>index.html</welcome-file>
+	</welcome-file-list>
+</web-app>
